@@ -1,4 +1,7 @@
-# YYYY-MM-DD
+# YYYY-MM-DD (Day) · Week N
+
+## Effort
+- X h Y min
 
 ## Worked on
 -
