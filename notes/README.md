@@ -16,6 +16,7 @@ Daily notes and what I'm learning, kept in Git so they have history.
 
 - [Claude Code](learning/claude-code.md)
 - [Workday](learning/workday.md)
+- [Workday hands-on practice guide](learning/workday-hands-on-guide.md): payroll year-end, payroll support, AP and 1099 exercises
 
 ## Daily routine
 
