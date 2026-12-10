@@ -6,6 +6,7 @@ My personal projects, one folder each.
 |---|---|
 | Website (`index.md`, `_config.yml`) | A simple static website published with GitHub Pages |
 | [`timesheet-mail-automation/`](timesheet-mail-automation/) | A Python script that reads timesheet emails from a mailbox and saves the entries to Excel |
+| [`workday-checklist/`](workday-checklist/) | A Workday US Benefits & Payroll configuration checklist (CSV) |
 
 ## Notes
 

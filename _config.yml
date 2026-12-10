@@ -5,3 +5,4 @@ theme: jekyll-theme-cayman
 exclude:
   - README.md
   - timesheet-mail-automation
+  - workday-checklist
