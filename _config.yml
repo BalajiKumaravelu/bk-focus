@@ -6,3 +6,4 @@ exclude:
   - README.md
   - timesheet-mail-automation
   - workday-checklist
+  - notes
