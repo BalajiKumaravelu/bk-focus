@@ -1,0 +1,9 @@
+# Secrets: keep your real settings in .env, never commit it
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated timesheets can contain personal data
+*.xlsx

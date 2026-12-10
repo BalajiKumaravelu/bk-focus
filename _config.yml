@@ -1,1 +1,7 @@
 theme: jekyll-theme-cayman
+
+# Only the website files are published by GitHub Pages.
+# Other projects in this repo are kept out of the site.
+exclude:
+  - README.md
+  - timesheet-mail-automation
