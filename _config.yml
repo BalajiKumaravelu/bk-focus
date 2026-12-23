@@ -7,3 +7,4 @@ exclude:
   - timesheet-mail-automation
   - workday-checklist
   - notes
+  - us-status-map
